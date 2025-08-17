@@ -1,0 +1,1 @@
+New file is crented using readFile method of module fs
